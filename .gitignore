@@ -1,0 +1,8 @@
+# .gradio
+.gradio
+.gradio_cache
+.gradio_logs
+
+# .venv
+.venv
+venv
