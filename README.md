@@ -21,8 +21,8 @@ This project is a Machine Learning-driven application that predicts whether wate
 
 1.  **Clone the repository**:
     ```bash
-    git clone <repository-url>
-    cd "Final Exam"
+    git clone https://github.com/Wahidu1/water_quality_prediction.git
+    cd water_quality_prediction
     ```
 
 2.  **Create and activate a virtual environment**:
